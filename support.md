@@ -20,3 +20,5 @@ title: padomeme – Υποστήριξη / Support
 For assistance with padomeme, email [thirdeyestudio.support@gmail.com](mailto:thirdeyestudio.support@gmail.com). Include the app version, device model and a description of the issue. No account is required to play.
 
 Third Eye Studio · Stamatios Asvestas
+
+[Όροι χρήσης / Terms of Service](./terms.html)
