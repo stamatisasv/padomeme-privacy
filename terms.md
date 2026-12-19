@@ -1,23 +1,23 @@
 ---
 layout: default
-title: padomeme – Όροι χρήσης / Terms of Service
+title: Padomeme – Όροι χρήσης / Terms of Service
 ---
 
-# padomeme — Όροι χρήσης
+# Padomeme — Όροι χρήσης
 
-**Ημερομηνία ισχύος: 18 Δεκεμβρίου 2026**
+**Ημερομηνία ισχύος: 19 Δεκεμβρίου 2026**
 
 [English version](#english-terms-of-service) · [Πολιτική απορρήτου](./) · [Υποστήριξη](./support.html)
 
 ## 1. Ποιος παρέχει την εφαρμογή
 
-Το padomeme παρέχεται από τον Stamatios Asvestas, με την ονομασία Third Eye Studio. Για υποστήριξη, παράπονα ή ερωτήσεις σχετικά με αυτούς τους όρους, επικοινώνησε στο [thirdeyestudio.support@gmail.com](mailto:thirdeyestudio.support@gmail.com).
+Το Padomeme παρέχεται από τον Stamatios Asvestas, με την ονομασία Third Eye Studio. Για υποστήριξη, παράπονα ή ερωτήσεις σχετικά με αυτούς τους όρους, επικοινώνησε στο [thirdeyestudio.support@gmail.com](mailto:thirdeyestudio.support@gmail.com).
 
-Οι όροι αφορούν τη χρήση της εφαρμογής padomeme και της προαιρετικής λειτουργίας προτάσεων λέξεων. Οι όροι του καταστήματος από το οποίο εγκαθιστάς την εφαρμογή ισχύουν επίσης για τη διανομή της.
+Οι όροι αφορούν τη χρήση της εφαρμογής Padomeme και της προαιρετικής λειτουργίας προτάσεων λέξεων. Οι όροι του καταστήματος από το οποίο εγκαθιστάς την εφαρμογή ισχύουν επίσης για τη διανομή της.
 
 ## 2. Το παιχνίδι και η πρόσβαση
 
-Το padomeme είναι παιχνίδι παντομίμας στα ελληνικά για παρέες που μοιράζονται μία συσκευή. Η τρέχουσα έκδοση διατίθεται δωρεάν, χωρίς αγορές εντός εφαρμογής ή διαφημίσεις, και δεν απαιτεί λογαριασμό.
+Το Padomeme είναι παιχνίδι παντομίμας στα ελληνικά για παρέες που μοιράζονται μία συσκευή. Η τρέχουσα έκδοση διατίθεται δωρεάν, χωρίς αγορές εντός εφαρμογής ή διαφημίσεις, και δεν απαιτεί λογαριασμό.
 
 Το βασικό παιχνίδι λειτουργεί χωρίς σύνδεση στο διαδίκτυο. Οι προτάσεις λέξεων, οι εξωτερικές σελίδες και η λήψη ενημερώσεων χρειάζονται σύνδεση. Το κατάστημα μπορεί να απαιτεί σύνδεση για δικούς του ελέγχους εγκατάστασης ή διανομής. Ενδέχεται να ισχύουν χρεώσεις σύνδεσης του παρόχου σου.
 
@@ -39,7 +39,7 @@ title: padomeme – Όροι χρήσης / Terms of Service
 
 ## 5. Απόρρητο και αποθηκευμένα παιχνίδια
 
-Η [Πολιτική απορρήτου](./) εξηγεί την τοπική αποθήκευση, τις προαιρετικές προτάσεις, τους παρόχους και τα αιτήματα διαγραφής δεδομένων. Οι μεταφορτώσεις στατιστικών παιχνιδιού είναι απενεργοποιημένες στην τρέχουσα έκδοση. Οι προτάσεις λέξεων λειτουργούν χωριστά.
+Η [Πολιτική απορρήτου](./) εξηγεί την τοπική αποθήκευση, τις προαιρετικές προτάσεις, τους παρόχους και τα αιτήματα διαγραφής δεδομένων. Οι μεταφορτώσεις στατιστικών παιχνιδιού είναι απενεργοποιημένες στην τρέχουσα έκδοση. Οι προτάσεις λέξεων λειτουργούν χωριστά. Νεότερες εκδόσεις προετοιμασίας περιλαμβάνουν ανενεργό AdMob/UMP. Πριν ενεργοποιηθούν διαφημίσεις θα εμφανιστούν οι απαιτούμενες ξεχωριστές επιλογές διαφημιστικού απορρήτου· η αποδοχή των όρων ή των στατιστικών δεν αποτελεί διαφημιστική συγκατάθεση.
 
 Η διαγραφή της εφαρμογής ή των δεδομένων της μπορεί να αφαιρέσει αποθηκευμένα παιχνίδια και πρόοδο. Οι αποθηκεύσεις διαφορετικών συσκευών και εγκαταστάσεων δεν συγχρονίζονται αυτόματα. Για αίτημα διαγραφής δεδομένων που έχουν αποσταλεί στην υπηρεσία, επικοινώνησε στο email υποστήριξης σύμφωνα με την πολιτική απορρήτου.
 
@@ -59,13 +59,13 @@ title: padomeme – Όροι χρήσης / Terms of Service
 
 # English Terms of Service
 
-**Effective date: 18 December 2026**
+**Effective date: 19 December 2026**
 
 ## 1. Provider and scope
 
 Padomeme is provided by Stamatios Asvestas, trading as Third Eye Studio. For support, complaints or questions about these terms, email [thirdeyestudio.support@gmail.com](mailto:thirdeyestudio.support@gmail.com).
 
-These terms cover the padomeme app and its optional word-suggestion service. The distribution terms of the store from which you install the app also apply.
+These terms cover the Padomeme app and its optional word-suggestion service. The distribution terms of the store from which you install the app also apply.
 
 ## 2. Game and access
 
@@ -91,7 +91,7 @@ Validation, duplicate checks and submission limits protect the service. We may r
 
 ## 5. Privacy and saves
 
-Our [Privacy Policy](./) explains local storage, optional submissions, providers and deletion requests. Gameplay statistics uploads are disabled in the current version; suggestions operate separately.
+Our [Privacy Policy](./) explains local storage, optional submissions, providers and deletion requests. Gameplay statistics uploads are disabled in the current version; suggestions operate separately. Newer preparation builds contain inactive AdMob/UMP SDKs. Required separate advertising privacy choices will be available before ads are enabled; accepting these terms or gameplay statistics is not advertising consent.
 
 Deleting the app or its data may remove saved games and progress. Saves do not automatically sync between devices or installations. To request deletion of data sent to the service, contact the support email as described in the Privacy Policy.
 

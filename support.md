@@ -1,11 +1,11 @@
 ---
 layout: default
-title: padomeme – Υποστήριξη / Support
+title: Padomeme – Υποστήριξη / Support
 ---
 
-# Υποστήριξη padomeme
+# Υποστήριξη Padomeme
 
-Το padomeme είναι ένα παιχνίδι παντομίμας στα ελληνικά για 2–6 ομάδες, με ένα κοινό κινητό.
+Το Padomeme είναι ένα παιχνίδι παντομίμας στα ελληνικά για 2–6 ομάδες, με ένα κοινό κινητό.
 
 ## Χρειάζεσαι βοήθεια;
 
@@ -17,7 +17,7 @@ title: padomeme – Υποστήριξη / Support
 
 ## English support
 
-For assistance with padomeme, email [thirdeyestudio.support@gmail.com](mailto:thirdeyestudio.support@gmail.com). Include the app version, device model and a description of the issue. No account is required to play.
+For assistance with Padomeme, email [thirdeyestudio.support@gmail.com](mailto:thirdeyestudio.support@gmail.com). Include the app version, device model and a description of the issue. No account is required to play.
 
 Third Eye Studio · Stamatios Asvestas
 

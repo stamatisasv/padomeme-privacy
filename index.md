@@ -1,11 +1,11 @@
 ---
 layout: default
-title: padomeme – Privacy Policy / Πολιτική απορρήτου
+title: Padomeme – Privacy Policy / Πολιτική απορρήτου
 ---
 
-# padomeme — Privacy policy
+# Padomeme — Privacy policy
 
-**Effective date: 18 December 2026**
+**Effective date: 19 December 2026**
 
 Padomeme is operated by Stamatios Asvestas, Third Eye Studio. For questions about privacy or requests concerning your personal data, email [thirdeyestudio.support@gmail.com](mailto:thirdeyestudio.support@gmail.com). [App support](./support.html) is available at the same address.
 
@@ -15,7 +15,9 @@ You can play without creating an account or connecting to the internet. Your set
 
 ## Optional gameplay statistics
 
-Earlier test builds offered an optional gameplay statistics feature. It grouped word outcomes, match and turn IDs, active guess times, remaining time, first or repeated exposure, game configuration, app version, platform and optional feedback reasons. This was used to improve the word collection, and the test collection has been closed. The feature is paused while we prepare the public release. The game itself and personal word progress continue to function locally. We do not interpret retained grouped statistics as proof that an individual player can be identified.
+Gameplay statistics uploads are currently disabled. Current builds may ask whether you agree to sharing statistics from new games and save your answer on your device; choosing either answer lets you play. You can change this choice in Settings → Απόρρητο και δεδομένα. Saving an agreement does not activate uploads while collection is disabled and is not consent to advertising. Any later activation will be explained before collection, with consent requested where required.
+
+Earlier test builds collected optional word outcomes, match and turn IDs, active guess times, remaining time, first or repeated exposure, game configuration, app version, platform and optional feedback reasons to improve the word collection. That test collection is closed. Gameplay, saved matches and personal word progress continue to work locally.
 
 ## Optional word suggestions
 
@@ -33,7 +35,25 @@ We plan to review and export suggestions and detailed records at least once each
 
 ## Advertising and tracking
 
-The current game contains no advertising SDK and does not use advertising identifiers or cross-app advertising tracking. The game is intended for a general audience. If we introduce advertising or change the data we collect, we will update this policy and the relevant choices before enabling those changes.
+**Current status — 19 December 2026:** advertising is not enabled. The submitted first App Store build has no advertising SDK; newer preparation builds contain Google Mobile Ads (AdMob) and Google's User Messaging Platform (UMP), with ad requests disabled. Creating an AdMob account, registering ad units or publishing a consent message does not by itself switch on advertising in the app. The following explains the advertising feature being prepared, not an assertion that it is already serving ads.
+
+### Advertising provider and information
+
+When enabled, AdMob would provide full-screen advertisements at selected breaks between rounds. The game can continue if an ad is unavailable. We do not supply team names, selected photos, suggested-word text or the game's per-word attempt records to AdMob as part of this integration.
+
+Google's SDKs and the advertising partners identified in the consent message may process IP addresses, approximate location derived from IP, device or advertising identifiers, ad impressions and interactions, and technical diagnostics. These support ad delivery, measurement, security and fraud prevention; personalization depends on the applicable choices and permissions. We do not request precise-location permission for advertising. See Google's [Android SDK data disclosure](https://developers.google.com/admob/android/privacy/play-data-disclosure) and [iOS SDK data disclosure](https://developers.google.com/admob/ios/privacy/data-disclosure).
+
+### Advertising choices are separate
+
+Where advertising consent is required, UMP will display a message explaining the purposes and partners before ad requests are allowed. The European message being configured provides consent, manage-options and do-not-consent choices. Advertising choices are stored separately from your optional gameplay-statistics choice. Declining advertising consent does not prevent local gameplay; it does not necessarily mean that all advertisements or all technical processing stop. Limited or non-personalized ads may be available depending on your choices, the provider's rules and local requirements.
+
+Where UMP requires a privacy-options entry point, Settings → Περισσότερα → Απόρρητο διαφημίσεων lets you revisit the provider's form and change or withdraw your choice. This row becomes available when the advertising feature and its required privacy options are active. Withdrawal affects future processing; it does not automatically erase earlier provider records. You can also use your device's advertising privacy controls and [Google's ad controls](https://myadcenter.google.com/).
+
+On iOS, advertising-identifier access or tracking that requires Apple's permission must also respect App Tracking Transparency. Current builds do not request that permission. A Google consent choice does not replace Apple's system permission.
+
+Google explains its data use in [How Google uses information from partner apps](https://policies.google.com/technologies/partner-sites) and its [Privacy Policy](https://policies.google.com/privacy). Google and disclosed partners may process information outside your country, including outside the EEA; see Google's [transfer frameworks](https://policies.google.com/privacy/frameworks). Their retention periods differ from our suggestion-service records; see [Google's retention policy](https://policies.google.com/technologies/retention). Deleting Padomeme does not automatically delete data already held by an advertising provider. You can contact us for help with a request or use the provider's own privacy controls.
+
+The game is for a general audience. Audience and age-related advertising settings, required disclosures and native consent/ad tests must be reviewed before live serving is enabled. Please contact us if you believe a child has submitted personal information so that we can review the request.
 
 ## Your rights
 
@@ -43,9 +63,9 @@ We do not require a user account, so we may need information sufficient to locat
 
 ---
 
-# Πολιτική απορρήτου padomeme
+# Πολιτική απορρήτου Padomeme
 
-**Ημερομηνία έναρξης ισχύος: 18 Δεκεμβρίου 2026**
+**Ημερομηνία έναρξης ισχύος: 19 Δεκεμβρίου 2026**
 
 Υπεύθυνος επεξεργασίας είναι ο Σταμάτιος Ασβεστάς, Third Eye Studio. Για θέματα απορρήτου ή αιτήματα σχετικά με τα δεδομένα σου, επικοινώνησε στο [thirdeyestudio.support@gmail.com](mailto:thirdeyestudio.support@gmail.com). [Υποστήριξη εφαρμογής](./support.html).
 
@@ -55,7 +75,9 @@ We do not require a user account, so we may need information sufficient to locat
 
 ## Προαιρετικά στατιστικά παιχνιδιού
 
-Παλαιότερες δοκιμαστικές εκδόσεις διέθεταν προαιρετική αποστολή στατιστικών, όπως αποτελέσματα λέξεων, αναγνωριστικά παιχνιδιού και σειράς, χρόνο μαντεψιάς, υπόλοιπο χρόνου, πρώτη ή επαναλαμβανόμενη εμφάνιση μιας λέξης, ρυθμίσεις παιχνιδιού, έκδοση, πλατφόρμα και προαιρετικούς λόγους δυσκολίας. Η δοκιμαστική συλλογή έχει κλείσει. Η λειτουργία βρίσκεται σε παύση όσο προετοιμάζουμε τη δημόσια έκδοση. Το παιχνίδι και η προσωπική πρόοδος λειτουργούν τοπικά.
+Η αποστολή στατιστικών παιχνιδιού είναι προς το παρόν απενεργοποιημένη. Οι τρέχουσες εκδόσεις μπορεί να σε ρωτήσουν αν συμφωνείς με την αποστολή στατιστικών από νέα παιχνίδια και να αποθηκεύσουν την απάντηση στη συσκευή· και οι δύο επιλογές επιτρέπουν το παιχνίδι. Μπορείς να αλλάξεις την επιλογή από Ρυθμίσεις → Απόρρητο και δεδομένα. Η αποθήκευση συμφωνίας δεν ενεργοποιεί τις μεταφορτώσεις όσο η συλλογή παραμένει απενεργοποιημένη και δεν αποτελεί συγκατάθεση για διαφημίσεις. Τυχόν μελλοντική ενεργοποίηση θα εξηγηθεί πριν από τη συλλογή, με αίτημα συγκατάθεσης όπου απαιτείται.
+
+Παλαιότερες δοκιμαστικές εκδόσεις συνέλεγαν προαιρετικά αποτελέσματα λέξεων, αναγνωριστικά παιχνιδιού και σειράς, ενεργό χρόνο μαντεψιάς, υπόλοιπο χρόνου, πρώτη ή επαναλαμβανόμενη εμφάνιση μιας λέξης, ρυθμίσεις παιχνιδιού, έκδοση, πλατφόρμα και προαιρετικούς λόγους δυσκολίας για τη βελτίωση της συλλογής. Εκείνη η δοκιμαστική συλλογή έχει κλείσει. Το παιχνίδι, οι αποθηκεύσεις και η προσωπική πρόοδος λειτουργούν τοπικά.
 
 ## Προτάσεις λέξεων
 
@@ -73,7 +95,25 @@ We do not require a user account, so we may need information sufficient to locat
 
 ## Διαφημίσεις και παρακολούθηση
 
-Η τρέχουσα εφαρμογή δεν περιλαμβάνει διαφημιστικό SDK και δεν χρησιμοποιεί διαφημιστικά αναγνωριστικά ή διαφημιστική παρακολούθηση μεταξύ εφαρμογών. Απευθύνεται σε γενικό κοινό. Αν προστεθούν διαφημίσεις ή αλλάξουν τα δεδομένα που συλλέγουμε, θα ενημερώσουμε την πολιτική και τις αντίστοιχες επιλογές πριν ενεργοποιηθούν οι αλλαγές.
+**Τρέχουσα κατάσταση — 19 Δεκεμβρίου 2026:** οι διαφημίσεις δεν είναι ενεργοποιημένες. Η πρώτη έκδοση που υποβλήθηκε στο App Store δεν περιλαμβάνει διαφημιστικό SDK· νεότερες εκδόσεις προετοιμασίας περιλαμβάνουν Google Mobile Ads (AdMob) και User Messaging Platform (UMP), με απενεργοποιημένα αιτήματα διαφημίσεων. Η δημιουργία λογαριασμού AdMob, ενοτήτων διαφημίσεων ή η δημοσίευση μηνύματος συναίνεσης δεν ενεργοποιεί από μόνη της τις διαφημίσεις στην εφαρμογή. Τα παρακάτω περιγράφουν τη λειτουργία που προετοιμάζεται, όχι ήδη ενεργή προβολή.
+
+### Πάροχος διαφημίσεων και πληροφορίες
+
+Όταν ενεργοποιηθεί, το AdMob θα παρέχει διαφημίσεις πλήρους οθόνης σε επιλεγμένα διαλείμματα μεταξύ γύρων. Αν δεν υπάρχει διαθέσιμη διαφήμιση, το παιχνίδι μπορεί να συνεχιστεί. Στο πλαίσιο αυτής της ενσωμάτωσης δεν δίνουμε στο AdMob ονόματα ομάδων, επιλεγμένες φωτογραφίες, κείμενα προτάσεων λέξεων ή τα αναλυτικά αποτελέσματα προσπαθειών ανά λέξη.
+
+Τα SDK της Google και οι διαφημιστικοί συνεργάτες που αναφέρονται στο μήνυμα συναίνεσης ενδέχεται να επεξεργάζονται διεύθυνση IP, κατά προσέγγιση τοποθεσία από την IP, αναγνωριστικά συσκευής ή διαφήμισης, εμφανίσεις και αλληλεπιδράσεις διαφημίσεων, καθώς και τεχνικά διαγνωστικά. Χρησιμοποιούνται για προβολή, μέτρηση, ασφάλεια και αποτροπή απάτης· η εξατομίκευση εξαρτάται από τις επιλογές και τις άδειες. Δεν ζητάμε άδεια ακριβούς τοποθεσίας για διαφημίσεις. Βλ. τις πληροφορίες SDK για [Android](https://developers.google.com/admob/android/privacy/play-data-disclosure) και [iOS](https://developers.google.com/admob/ios/privacy/data-disclosure).
+
+### Ξεχωριστές επιλογές διαφημίσεων
+
+Όπου απαιτείται διαφημιστική συγκατάθεση, το UMP θα εμφανίζει μήνυμα με τους σκοπούς και τους συνεργάτες πριν επιτραπούν αιτήματα διαφημίσεων. Το ευρωπαϊκό μήνυμα που ρυθμίζεται προσφέρει συναίνεση, διαχείριση επιλογών και άρνηση. Οι επιλογές διαφημίσεων αποθηκεύονται χωριστά από τη συγκατάθεση για προαιρετικά στατιστικά παιχνιδιού. Η άρνηση δεν εμποδίζει το τοπικό παιχνίδι και δεν σημαίνει αναγκαστικά διακοπή κάθε διαφήμισης ή κάθε τεχνικής επεξεργασίας. Μπορεί να είναι διαθέσιμες περιορισμένες ή μη εξατομικευμένες διαφημίσεις, ανάλογα με τις επιλογές, τους κανόνες του παρόχου και τις τοπικές απαιτήσεις.
+
+Όπου το UMP απαιτεί πρόσβαση στις επιλογές απορρήτου, από Ρυθμίσεις → Περισσότερα → Απόρρητο διαφημίσεων μπορείς να ανοίξεις ξανά τη φόρμα και να αλλάξεις ή να ανακαλέσεις την επιλογή. Η γραμμή εμφανίζεται όταν ενεργοποιηθούν η διαφημιστική λειτουργία και οι αντίστοιχες απαιτούμενες επιλογές. Η ανάκληση αφορά μελλοντική επεξεργασία και δεν διαγράφει αυτόματα παλαιότερα αρχεία του παρόχου. Μπορείς επίσης να χρησιμοποιήσεις τις ρυθμίσεις διαφημιστικού απορρήτου της συσκευής και τα [εργαλεία της Google](https://myadcenter.google.com/).
+
+Στο iOS, η πρόσβαση σε διαφημιστικό αναγνωριστικό ή παρακολούθηση που απαιτεί άδεια της Apple πρέπει να σέβεται και το App Tracking Transparency. Οι τρέχουσες εκδόσεις δεν ζητούν αυτή την άδεια. Η επιλογή στη φόρμα της Google δεν αντικαθιστά την άδεια του λειτουργικού συστήματος.
+
+Η Google εξηγεί τη χρήση δεδομένων στις σελίδες [Πληροφορίες από συνεργαζόμενες εφαρμογές](https://policies.google.com/technologies/partner-sites?hl=el) και [Πολιτική απορρήτου](https://policies.google.com/privacy?hl=el). Η ίδια και οι αναφερόμενοι συνεργάτες ενδέχεται να επεξεργάζονται πληροφορίες εκτός της χώρας σου, συμπεριλαμβανομένων χωρών εκτός ΕΟΧ· βλ. τα [πλαίσια διαβίβασης](https://policies.google.com/privacy/frameworks?hl=el). Οι χρόνοι διατήρησής τους διαφέρουν από τα αρχεία της δικής μας υπηρεσίας προτάσεων· βλ. την [πολιτική διατήρησης της Google](https://policies.google.com/technologies/retention?hl=el). Η διαγραφή του Padomeme δεν διαγράφει αυτόματα δεδομένα που έχουν ήδη αποσταλεί σε διαφημιστικό πάροχο. Για βοήθεια με αίτημα μπορείς να επικοινωνήσεις μαζί μας ή να χρησιμοποιήσεις τα εργαλεία απορρήτου του παρόχου.
+
+Το παιχνίδι απευθύνεται σε γενικό κοινό. Οι ρυθμίσεις κοινού και ηλικιακής μεταχείρισης, οι απαιτούμενες γνωστοποιήσεις και οι δοκιμές συναίνεσης/διαφημίσεων στις συσκευές πρέπει να ελεγχθούν πριν ενεργοποιηθεί κανονική προβολή. Αν πιστεύεις ότι παιδί έχει υποβάλει προσωπικές πληροφορίες, επικοινώνησε μαζί μας για να εξετάσουμε το αίτημα.
 
 ## Τα δικαιώματά σου
 
