@@ -35,7 +35,7 @@ We plan to review and export suggestions and detailed records at least once each
 
 ## Advertising and tracking
 
-**Current status — 19 December 2026:** advertising is not enabled. The submitted first App Store build has no advertising SDK; newer preparation builds contain Google Mobile Ads (AdMob) and Google's User Messaging Platform (UMP), with ad requests disabled. Creating an AdMob account, registering ad units or publishing a consent message does not by itself switch on advertising in the app. The following explains the advertising feature being prepared, not an assertion that it is already serving ads.
+**Current status — 19 December 2026:** paid advertising is not enabled. The submitted first App Store build has no advertising SDK; standard preparation builds contain inactive Google Mobile Ads (AdMob) and Google's User Messaging Platform (UMP). Explicit private consent-test builds may contact Google to display the published consent form and Google demo ads using the data and choices described below. They do not use our paid ad units. On Android this test app is installed separately from the Google Play app, with separate local storage. Creating an AdMob account, registering ad units or publishing a consent message does not by itself switch on advertising in the app. The following covers these private tests and the advertising feature being prepared, not an assertion that paid ads are already serving in the standard app.
 
 ### Advertising provider and information
 
@@ -95,7 +95,7 @@ We do not require a user account, so we may need information sufficient to locat
 
 ## Διαφημίσεις και παρακολούθηση
 
-**Τρέχουσα κατάσταση — 19 Δεκεμβρίου 2026:** οι διαφημίσεις δεν είναι ενεργοποιημένες. Η πρώτη έκδοση που υποβλήθηκε στο App Store δεν περιλαμβάνει διαφημιστικό SDK· νεότερες εκδόσεις προετοιμασίας περιλαμβάνουν Google Mobile Ads (AdMob) και User Messaging Platform (UMP), με απενεργοποιημένα αιτήματα διαφημίσεων. Η δημιουργία λογαριασμού AdMob, ενοτήτων διαφημίσεων ή η δημοσίευση μηνύματος συναίνεσης δεν ενεργοποιεί από μόνη της τις διαφημίσεις στην εφαρμογή. Τα παρακάτω περιγράφουν τη λειτουργία που προετοιμάζεται, όχι ήδη ενεργή προβολή.
+**Τρέχουσα κατάσταση — 19 Δεκεμβρίου 2026:** η κανονική προβολή διαφημίσεων επί πληρωμή δεν είναι ενεργοποιημένη. Η πρώτη έκδοση που υποβλήθηκε στο App Store δεν περιλαμβάνει διαφημιστικό SDK· οι κανονικές εκδόσεις προετοιμασίας περιλαμβάνουν ανενεργά Google Mobile Ads (AdMob) και User Messaging Platform (UMP). Ρητά επιλεγμένες ιδιωτικές εκδόσεις δοκιμής συναίνεσης μπορούν να επικοινωνούν με την Google για να εμφανίσουν το δημοσιευμένο μήνυμα συναίνεσης και δοκιμαστικές διαφημίσεις της Google, με τα δεδομένα και τις επιλογές που περιγράφονται παρακάτω. Δεν χρησιμοποιούν τις δικές μας ενότητες διαφημίσεων επί πληρωμή. Στο Android η δοκιμαστική εφαρμογή εγκαθίσταται χωριστά από την εφαρμογή Google Play και έχει δική της τοπική αποθήκευση. Η δημιουργία λογαριασμού AdMob, ενοτήτων διαφημίσεων ή η δημοσίευση μηνύματος συναίνεσης δεν ενεργοποιεί από μόνη της τις διαφημίσεις στην εφαρμογή. Τα παρακάτω καλύπτουν αυτές τις ιδιωτικές δοκιμές και τη λειτουργία που προετοιμάζεται, όχι ήδη ενεργή προβολή διαφημίσεων επί πληρωμή στην κανονική εφαρμογή.
 
 ### Πάροχος διαφημίσεων και πληροφορίες
 

@@ -39,7 +39,7 @@ title: Padomeme – Όροι χρήσης / Terms of Service
 
 ## 5. Απόρρητο και αποθηκευμένα παιχνίδια
 
-Η [Πολιτική απορρήτου](./) εξηγεί την τοπική αποθήκευση, τις προαιρετικές προτάσεις, τους παρόχους και τα αιτήματα διαγραφής δεδομένων. Οι μεταφορτώσεις στατιστικών παιχνιδιού είναι απενεργοποιημένες στην τρέχουσα έκδοση. Οι προτάσεις λέξεων λειτουργούν χωριστά. Νεότερες εκδόσεις προετοιμασίας περιλαμβάνουν ανενεργό AdMob/UMP. Πριν ενεργοποιηθούν διαφημίσεις θα εμφανιστούν οι απαιτούμενες ξεχωριστές επιλογές διαφημιστικού απορρήτου· η αποδοχή των όρων ή των στατιστικών δεν αποτελεί διαφημιστική συγκατάθεση.
+Η [Πολιτική απορρήτου](./) εξηγεί την τοπική αποθήκευση, τις προαιρετικές προτάσεις, τους παρόχους και τα αιτήματα διαγραφής δεδομένων. Οι μεταφορτώσεις στατιστικών παιχνιδιού είναι απενεργοποιημένες στην τρέχουσα έκδοση. Οι προτάσεις λέξεων λειτουργούν χωριστά. Οι κανονικές εκδόσεις προετοιμασίας περιλαμβάνουν ανενεργό AdMob/UMP· ξεχωριστές ιδιωτικές εκδόσεις δοκιμών μπορούν να ενεργοποιούν τις φόρμες συναίνεσης και αποκλειστικά δοκιμαστικές διαφημίσεις της Google, όπως περιγράφεται στην πολιτική απορρήτου. Πριν ενεργοποιηθούν διαφημίσεις θα εμφανιστούν οι απαιτούμενες ξεχωριστές επιλογές διαφημιστικού απορρήτου· η αποδοχή των όρων ή των στατιστικών δεν αποτελεί διαφημιστική συγκατάθεση.
 
 Η διαγραφή της εφαρμογής ή των δεδομένων της μπορεί να αφαιρέσει αποθηκευμένα παιχνίδια και πρόοδο. Οι αποθηκεύσεις διαφορετικών συσκευών και εγκαταστάσεων δεν συγχρονίζονται αυτόματα. Για αίτημα διαγραφής δεδομένων που έχουν αποσταλεί στην υπηρεσία, επικοινώνησε στο email υποστήριξης σύμφωνα με την πολιτική απορρήτου.
 
@@ -91,7 +91,7 @@ Validation, duplicate checks and submission limits protect the service. We may r
 
 ## 5. Privacy and saves
 
-Our [Privacy Policy](./) explains local storage, optional submissions, providers and deletion requests. Gameplay statistics uploads are disabled in the current version; suggestions operate separately. Newer preparation builds contain inactive AdMob/UMP SDKs. Required separate advertising privacy choices will be available before ads are enabled; accepting these terms or gameplay statistics is not advertising consent.
+Our [Privacy Policy](./) explains local storage, optional submissions, providers and deletion requests. Gameplay statistics uploads are disabled in the current version; suggestions operate separately. Standard preparation builds contain inactive AdMob/UMP SDKs; separate private test builds may enable consent forms and only Google demo ads as described in the Privacy Policy. Required separate advertising privacy choices will be available before ads are enabled; accepting these terms or gameplay statistics is not advertising consent.
 
 Deleting the app or its data may remove saved games and progress. Saves do not automatically sync between devices or installations. To request deletion of data sent to the service, contact the support email as described in the Privacy Policy.
 
