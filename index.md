@@ -5,7 +5,7 @@ title: Padomeme – Privacy Policy / Πολιτική απορρήτου
 
 # Padomeme — Privacy policy
 
-**Effective date: 19 December 2026**
+**Effective date: 21 December 2026**
 
 Padomeme is operated by Stamatios Asvestas, Third Eye Studio. For questions about privacy or requests concerning your personal data, email [thirdeyestudio.support@gmail.com](mailto:thirdeyestudio.support@gmail.com). [App support](./support.html) is available at the same address.
 
@@ -15,9 +15,11 @@ You can play without creating an account or connecting to the internet. Your set
 
 ## Optional gameplay statistics
 
-Gameplay statistics uploads are currently disabled. Current builds may ask whether you agree to sharing statistics from new games and save your answer on your device; choosing either answer lets you play. You can change this choice in Settings → Απόρρητο και δεδομένα. Saving an agreement does not activate uploads while collection is disabled and is not consent to advertising. Any later activation will be explained before collection, with consent requested where required.
+Gameplay statistics are optional. In updates with gameplay collection enabled, choosing “Συμφωνώ” allows statistics from newly started games to be sent to Supabase to improve the word collection and gameplay. Choosing “Όχι, ευχαριστώ” keeps gameplay statistics on your device and does not limit play. Previously saved choices are respected. Change or withdraw your choice at any time in Settings → Περισσότερα → Απόρρητο και δεδομένα. Withdrawal stops future uploads and prevents pending records from the previously eligible games being uploaded later if you agree again; it does not automatically delete records already received by the server. You can contact us about deletion.
 
-Earlier test builds collected optional word outcomes, match and turn IDs, active guess times, remaining time, first or repeated exposure, game configuration, app version, platform and optional feedback reasons to improve the word collection. That test collection is closed. Gameplay, saved matches and personal word progress continue to work locally.
+With your consent, we collect word IDs and outcomes (correct, passed, timed out or unresolved), match and turn IDs, active time and remaining time, first or repeated exposure on the device, selected categories and difficulty, round and team counts, app version, platform and optional word-feedback reasons. Team names, photos, sound recordings and the word-suggestion installation identifier are not included. Gameplay IDs distinguish games and turns; they are not account IDs. Network addresses are processed by the service and a keyed network hash is used for abuse prevention and rate limiting. These data are not used for advertising or cross-app tracking. Internal data-quality checks may exclude unusual answer patterns from aggregate reports without changing local scores.
+
+Earlier releases, including 0.1.7 and the initial App Store release 0.2.79, have gameplay uploads disabled even when an agreement is saved. The earlier TEST collection remains closed; enabling a new collection does not relabel or upload old TEST matches. Gameplay, saved matches and personal word progress continue to work locally and offline. Gameplay consent and advertising choices remain separate.
 
 ## Optional word suggestions
 
@@ -27,7 +29,7 @@ Submitting suggestions is voluntary. Please do not include personal data in sugg
 
 ## Service providers
 
-Supabase provides the database and Edge Functions for the suggestion service and past test gameplay collection. The primary database is hosted in AWS's EU West (Ireland) region. Operational logs, support, Edge Function processing and other service provider operations may involve processing in other countries. See Supabase's [data residency and international transfer information](https://supabase.com/legal/privacy-resources/data-residency-and-transfers-faq) and [data processing terms](https://supabase.com/legal/customer-resources/data-processing-addendum). Our privacy and support pages are hosted by GitHub Pages. When visiting these pages or contacting us by email, those service providers may process connection or email information to deliver their services.
+Supabase provides the database and Edge Functions for the suggestion service and optional gameplay collection. The primary database is hosted in AWS's EU West (Ireland) region. Operational logs, support, Edge Function processing and other service provider operations may involve processing in other countries. See Supabase's [data residency and international transfer information](https://supabase.com/legal/privacy-resources/data-residency-and-transfers-faq) and [data processing terms](https://supabase.com/legal/customer-resources/data-processing-addendum). Our privacy and support pages are hosted by GitHub Pages. When visiting these pages or contacting us by email, those service providers may process connection or email information to deliver their services.
 
 ## Retention and deletion
 
@@ -75,9 +77,11 @@ We do not require a user account, so we may need information sufficient to locat
 
 ## Προαιρετικά στατιστικά παιχνιδιού
 
-Η αποστολή στατιστικών παιχνιδιού είναι προς το παρόν απενεργοποιημένη. Οι τρέχουσες εκδόσεις μπορεί να σε ρωτήσουν αν συμφωνείς με την αποστολή στατιστικών από νέα παιχνίδια και να αποθηκεύσουν την απάντηση στη συσκευή· και οι δύο επιλογές επιτρέπουν το παιχνίδι. Μπορείς να αλλάξεις την επιλογή από Ρυθμίσεις → Απόρρητο και δεδομένα. Η αποθήκευση συμφωνίας δεν ενεργοποιεί τις μεταφορτώσεις όσο η συλλογή παραμένει απενεργοποιημένη και δεν αποτελεί συγκατάθεση για διαφημίσεις. Τυχόν μελλοντική ενεργοποίηση θα εξηγηθεί πριν από τη συλλογή, με αίτημα συγκατάθεσης όπου απαιτείται.
+Τα στατιστικά παιχνιδιού είναι προαιρετικά. Σε ενημερώσεις με ενεργή συλλογή, η επιλογή «Συμφωνώ» επιτρέπει την αποστολή στατιστικών από νέα παιχνίδια στο Supabase για τη βελτίωση της συλλογής λέξεων και του παιχνιδιού. Η επιλογή «Όχι, ευχαριστώ» κρατά τα στατιστικά στη συσκευή και δεν περιορίζει το παιχνίδι. Σεβόμαστε τις ήδη αποθηκευμένες επιλογές. Μπορείς να αλλάξεις ή να ανακαλέσεις τη συγκατάθεση από Ρυθμίσεις → Περισσότερα → Απόρρητο και δεδομένα. Η ανάκληση σταματά τις μελλοντικές αποστολές και εμποδίζει τη μεταγενέστερη αποστολή εκκρεμών εγγραφών από τα προηγουμένως επιλέξιμα παιχνίδια, ακόμη κι αν συμφωνήσεις ξανά. Δεν διαγράφει αυτόματα εγγραφές που έλαβε ήδη ο διακομιστής. Μπορείς να επικοινωνήσεις μαζί μας για διαγραφή.
 
-Παλαιότερες δοκιμαστικές εκδόσεις συνέλεγαν προαιρετικά αποτελέσματα λέξεων, αναγνωριστικά παιχνιδιού και σειράς, ενεργό χρόνο μαντεψιάς, υπόλοιπο χρόνου, πρώτη ή επαναλαμβανόμενη εμφάνιση μιας λέξης, ρυθμίσεις παιχνιδιού, έκδοση, πλατφόρμα και προαιρετικούς λόγους δυσκολίας για τη βελτίωση της συλλογής. Εκείνη η δοκιμαστική συλλογή έχει κλείσει. Το παιχνίδι, οι αποθηκεύσεις και η προσωπική πρόοδος λειτουργούν τοπικά.
+Με τη συγκατάθεσή σου συλλέγουμε αναγνωριστικά λέξεων και αποτελέσματα (σωστή απάντηση, πάσο, λήξη χρόνου ή μη ολοκληρωμένη εμφάνιση), αναγνωριστικά παιχνιδιού και σειράς, ενεργό χρόνο και υπόλοιπο χρόνου, πρώτη ή επαναλαμβανόμενη εμφάνιση στη συσκευή, επιλεγμένες κατηγορίες και δυσκολία, αριθμό γύρων και ομάδων, έκδοση, πλατφόρμα και προαιρετικούς λόγους δυσκολίας λέξεων. Δεν περιλαμβάνονται ονόματα ομάδων, φωτογραφίες, ηχογραφήσεις ή το αναγνωριστικό εγκατάστασης των προτάσεων λέξεων. Τα αναγνωριστικά παιχνιδιού και σειράς δεν είναι αναγνωριστικά λογαριασμού. Η υπηρεσία επεξεργάζεται διευθύνσεις δικτύου και χρησιμοποιεί κλειδωμένο κατακερματισμό δικτύου για αποτροπή κατάχρησης και περιορισμό αιτημάτων. Δεν χρησιμοποιούμε αυτά τα δεδομένα για διαφημίσεις ή παρακολούθηση μεταξύ εφαρμογών. Εσωτερικοί έλεγχοι ποιότητας μπορεί να εξαιρούν ασυνήθιστα μοτίβα απαντήσεων από συγκεντρωτικές αναφορές χωρίς αλλαγή των τοπικών σκορ.
+
+Προηγούμενες εκδόσεις, όπως η 0.1.7 και η πρώτη έκδοση App Store 0.2.79, έχουν απενεργοποιημένες αποστολές ακόμη κι αν έχει αποθηκευτεί συμφωνία. Η παλαιότερη TEST συλλογή παραμένει κλειστή· η νέα συλλογή δεν επαναταξινομεί ούτε ανεβάζει παλιά TEST παιχνίδια. Το παιχνίδι, οι αποθηκεύσεις και η προσωπική πρόοδος λειτουργούν τοπικά και εκτός σύνδεσης. Η συγκατάθεση στατιστικών και οι επιλογές διαφημίσεων παραμένουν ξεχωριστές.
 
 ## Προτάσεις λέξεων
 
@@ -87,7 +91,7 @@ We do not require a user account, so we may need information sufficient to locat
 
 ## Πάροχοι υπηρεσιών
 
-Χρησιμοποιούμε τη Supabase για τη βάση δεδομένων και τις λειτουργίες του διακομιστή για τις προτάσεις και την προηγούμενη δοκιμαστική συλλογή. Η κύρια βάση βρίσκεται στην περιοχή AWS EU West (Ιρλανδία). Η υποστήριξη, τα λειτουργικά αρχεία καταγραφής και άλλες υπηρεσίες ενδέχεται να περιλαμβάνουν επεξεργασία σε άλλες χώρες. Περισσότερες πληροφορίες παρέχει η [Supabase](https://supabase.com/legal/privacy-resources/data-residency-and-transfers-faq) και οι [όροι επεξεργασίας της](https://supabase.com/legal/customer-resources/data-processing-addendum). Οι σελίδες απορρήτου και υποστήριξης φιλοξενούνται στο GitHub Pages. Κατά την πρόσβαση στις σελίδες ή την επικοινωνία με email, οι αντίστοιχοι πάροχοι ενδέχεται να επεξεργαστούν στοιχεία σύνδεσης ή email για την παροχή της υπηρεσίας.
+Χρησιμοποιούμε τη Supabase για τη βάση δεδομένων και τις λειτουργίες του διακομιστή για τις προτάσεις και την προαιρετική συλλογή στατιστικών παιχνιδιού. Η κύρια βάση βρίσκεται στην περιοχή AWS EU West (Ιρλανδία). Η υποστήριξη, τα λειτουργικά αρχεία καταγραφής και άλλες υπηρεσίες ενδέχεται να περιλαμβάνουν επεξεργασία σε άλλες χώρες. Περισσότερες πληροφορίες παρέχει η [Supabase](https://supabase.com/legal/privacy-resources/data-residency-and-transfers-faq) και οι [όροι επεξεργασίας της](https://supabase.com/legal/customer-resources/data-processing-addendum). Οι σελίδες απορρήτου και υποστήριξης φιλοξενούνται στο GitHub Pages. Κατά την πρόσβαση στις σελίδες ή την επικοινωνία με email, οι αντίστοιχοι πάροχοι ενδέχεται να επεξεργαστούν στοιχεία σύνδεσης ή email για την παροχή της υπηρεσίας.
 
 ## Διατήρηση και διαγραφή
 
