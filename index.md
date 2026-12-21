@@ -67,7 +67,7 @@ We do not require a user account, so we may need information sufficient to locat
 
 # Πολιτική απορρήτου Padomeme
 
-**Ημερομηνία έναρξης ισχύος: 19 Δεκεμβρίου 2026**
+**Ημερομηνία έναρξης ισχύος: 21 Δεκεμβρίου 2026**
 
 Υπεύθυνος επεξεργασίας είναι ο Σταμάτιος Ασβεστάς, Third Eye Studio. Για θέματα απορρήτου ή αιτήματα σχετικά με τα δεδομένα σου, επικοινώνησε στο [thirdeyestudio.support@gmail.com](mailto:thirdeyestudio.support@gmail.com). [Υποστήριξη εφαρμογής](./support.html).
 
